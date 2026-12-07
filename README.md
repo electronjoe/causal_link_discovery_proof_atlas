@@ -1,3 +1,6 @@
+> **Renamed to Proof Rosetta:** This project has moved to [**`electronjoe/causal-link-discovery-proof-rosetta`**](https://github.com/electronjoe/causal-link-discovery-proof-rosetta) and its live interactive site is now hosted at [**`https://electronjoe.github.io/causal-link-discovery-proof-rosetta/`**](https://electronjoe.github.io/causal-link-discovery-proof-rosetta/).  
+> This repository is retained as a public archive copy so previously shared links continue to work; the old GitHub Pages URL automatically redirects to the new Proof Rosetta site.
+
 # Proof Atlas: Causal Link Discovery with Unequal Edge Error Tolerance
 
 [![Verify Lean claims (Paranoid CI)](https://github.com/electronjoe/causal_link_discovery_proof_atlas/actions/workflows/verify-lean.yml/badge.svg)](https://github.com/electronjoe/causal_link_discovery_proof_atlas/actions/workflows/verify-lean.yml)
